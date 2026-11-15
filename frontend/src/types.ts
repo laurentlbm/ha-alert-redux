@@ -120,4 +120,5 @@ export interface Alert {
   unlockButtons: string[];
   /** A generated alert's generator: its sensor's entity ID (spec §12.3). */
   generatedBy: string | null;
+  subjectEntityId: string | null;
 }

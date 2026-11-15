@@ -84,6 +84,7 @@ export function toAlert(entity: HassEntity): Alert {
     buttons: textList(attributes.buttons),
     unlockButtons: textList(attributes.buttons_require_unlock),
     generatedBy: toText(attributes.generated_by),
+    subjectEntityId: toText(attributes.subject_entity),
   };
 }
 

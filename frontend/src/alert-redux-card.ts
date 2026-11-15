@@ -626,7 +626,7 @@ export class AlertReduxCard extends LitElement {
   }
 
   private _moreInfo(alert: Alert): void {
-    this._fire("hass-more-info", { entityId: alert.entityId });
+    this._fire("hass-more-info", { entityId: alert.subjectEntityId ?? alert.entityId });
   }
 
   private _fire(type: string, detail: Record<string, unknown>): void {
